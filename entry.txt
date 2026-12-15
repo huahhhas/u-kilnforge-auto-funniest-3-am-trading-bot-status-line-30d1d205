@@ -1,0 +1,1 @@
+03:07 STATUS: 20x long down 41%. No panic yet; panic is scheduled for 03:15, pending confirmation from the next candle.
